@@ -3,9 +3,9 @@ This guide goes through the steps required to install and configure an end to en
 # Scenario
 ```
  (|)_______           (|)_________            _____________
-  | Rak811 | - - - - - | LoRa Gw | - - - - - | LoRa Server|
-  |________|           |_________|           |   stack    |
-                                             |____________|
+  | Rak811 | - - - - - | LoRa Gw | - - - - - | LoRa Server |
+  |________|           |_________|           |    stack    |
+                                             |_____________|
 ```
 ## Hardware
 
