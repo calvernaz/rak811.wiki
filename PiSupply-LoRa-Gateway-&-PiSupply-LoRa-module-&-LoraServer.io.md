@@ -50,3 +50,9 @@ Update the `global_conf.json` configuration and use the *IP* where the server is
         "forward_crc_disabled": false
     }
 ```
+
+Run the packet forwarder,
+
+`./lora_pkt_fwd`
+
+
