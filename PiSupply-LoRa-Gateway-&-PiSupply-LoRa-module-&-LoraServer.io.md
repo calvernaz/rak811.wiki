@@ -32,7 +32,21 @@ cd ../lora_gateway
 
 cd ../packet_forwarder/lora_pkt_fwd
 ./update_gwid.sh local_conf.json
+```
 
+Update the `global_conf.json` configuration and use the *IP* where the server is running.
 
-
+```
+    "gateway_conf": {
+        "gateway_ID": "",
+        "server_address": "IP_LORA_SERVER",
+        "serv_port_up": 1700,
+        "serv_port_down": 1700,
+        "keepalive_interval": 10,
+        "stat_interval": 30,
+        "push_timeout_ms": 100,
+        "forward_crc_valid": true,
+        "forward_crc_error": false,
+        "forward_crc_disabled": false
+    }
 ```
