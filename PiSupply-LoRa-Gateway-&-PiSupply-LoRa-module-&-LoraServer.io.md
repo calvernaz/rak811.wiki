@@ -72,6 +72,7 @@ docker-compose up -d
 
 Open the [Lora App Server](http://localhost:9080):
  - Create a network server (name and dns _"lora-server:8000"_)
+ - Create a service and a device profile
 
 ## Lora Module
 
