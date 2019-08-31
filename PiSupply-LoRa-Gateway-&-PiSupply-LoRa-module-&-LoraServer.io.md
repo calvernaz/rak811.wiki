@@ -70,7 +70,7 @@ cd loraserver-docker
 docker-compose up -d
 ```
 
-Open the [Lora App Server](localhost:9080).
+Open the [Lora App Server](http://localhost:9080).
 
 ## Lora Module
 
