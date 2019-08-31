@@ -57,3 +57,10 @@ Run the packet forwarder,
 ./lora_pkt_fwd
 ```
 
+## Lora Module
+
+```
+git clone https://github.com/calvernaz/rak811.git
+cd rak811/examples
+sudo go run main.go
+```
