@@ -5,7 +5,7 @@ This guide goes through the steps required to install and configure an end to en
  (|)_______           (|)_________            _____________
   | Rak811 | - - - - - | LoRa Gw | - - - - - | LoRa Server |
   |________|           |_________|           |    stack    |
-                                             |_____________|
+     RPi3                 RPi3               |_____________|
 ```
 ## Hardware
 
