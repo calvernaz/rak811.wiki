@@ -63,7 +63,8 @@ Run the packet forwarder,
 ## LoRa Server
 
 [LoRaServer docker-compose.yml](https://gist.github.com/calvernaz/e2c37f7c4add34848e9bd16c944c75a8)
-[Docker compose environment] (https://gist.github.com/calvernaz/8ba659a43bf5d547f4276f3ba3a3c1c9)
+
+[Docker compose environment](https://gist.github.com/calvernaz/8ba659a43bf5d547f4276f3ba3a3c1c9)
 
 ## Lora Module
 
