@@ -71,8 +71,11 @@ docker-compose up -d
 ```
 
 Open the [Lora App Server](http://localhost:9080):
- - Create a network server (name and dns _"lora-server:8000"_)
- - Create a service and a device profile
+ * Create a network server (name and dns _"lora-server:8000"_)
+ * Create a service and a device profile
+  ** Open the "Join OTAA/ABP" tab on the device profile and set the option "Device supports OTAA".
+ * Create a gateway and use the "Gateway id" created during the setup of the LoRa Gateway.
+ * Create an application 
 
 ## Lora Module
 
