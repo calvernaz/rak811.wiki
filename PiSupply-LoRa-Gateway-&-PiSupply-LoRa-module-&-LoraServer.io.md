@@ -2,6 +2,9 @@ This guide goes through the steps required to install and configure an end to en
 
 # Scenario
 ```
+
+  Lora Module          LoRa Gateway             LoRa Server
+
  (|)_______           (|)________            _____________
   | Rak811 | - - - - - | Rak833  | - - - - - | LoRa Server |
   |________|           |_________|           |    stack    |
