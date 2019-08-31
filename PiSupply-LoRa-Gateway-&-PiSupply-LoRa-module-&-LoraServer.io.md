@@ -53,6 +53,7 @@ Update the `global_conf.json` configuration and use the *IP* where the server is
 
 Run the packet forwarder,
 
-`./lora_pkt_fwd`
-
+```
+./lora_pkt_fwd
+```
 
