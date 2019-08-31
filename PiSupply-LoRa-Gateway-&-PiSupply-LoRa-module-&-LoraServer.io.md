@@ -62,11 +62,17 @@ Run the packet forwarder,
 
 ## LoRa Server
 
-[LoRaServer docker-compose.yml](https://gist.github.com/calvernaz/e2c37f7c4add34848e9bd16c944c75a8)
+The LoRa Server can be installed using docker compose.
 
-[Docker compose environment](https://gist.github.com/calvernaz/8ba659a43bf5d547f4276f3ba3a3c1c9)
+```
+git clone https://github.com/brocaar/loraserver-docker.git
+cd loraserver-docker
+docker-compose up -d
+```
 
 ## Lora Module
+
+To test the setup before we start developing a full fledge application, we can run an example,
 
 ```
 git clone https://github.com/calvernaz/rak811.git
