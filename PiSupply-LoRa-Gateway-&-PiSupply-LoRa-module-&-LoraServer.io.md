@@ -26,5 +26,13 @@ make all
 git clone https://github.com/Lora-net/packet_forwarder.git
 cd packet_forwarder
 make all
-```
 
+cd ../lora_gateway
+./reset_lgw.sh start 22
+
+cd ../packet_forwarder/lora_pkt_fwd
+./update_gwid.sh local_conf.json
+
+
+
+```
