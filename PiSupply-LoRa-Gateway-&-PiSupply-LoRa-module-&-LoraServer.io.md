@@ -1,4 +1,4 @@
-This guide goes through the steps required to install and configure an end to end scenario, for a LoRa network. 
+This guide goes through the steps required to install and configure an end to end scenario for a LoRa network. 
 
 # Scenario
 ```
