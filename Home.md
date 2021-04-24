@@ -1,4 +1,4 @@
-# Welcome to the rak811 wiki!
+# Welcome to the RAK811 wiki!
 
 
 ## Setup Lora Gateway and Lora Node
